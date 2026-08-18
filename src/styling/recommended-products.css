@@ -1,0 +1,41 @@
+/* ========== RECOMMENDED SECTION LAYOUT ========== */
+.recommended-section {
+  width: 100%;
+  padding: 60px 24px;
+  max-width: 1440px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.recommended-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.recommended-title {
+  margin: 0;
+  font-size: clamp(1.75rem, 2vw, 2.2rem);
+  color: #111827;
+}
+
+.recommended-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 24px;
+  scroll-snap-type: x mandatory;
+  padding: 14px 0;
+  scroll-behavior: smooth;
+}
+
+.recommended-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.recommended-grid {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
